@@ -46,7 +46,7 @@ jobs:
           images: ghcr.io/katharine/pebble-wordle-emoji
           tags: |
             type=ref,event=tag
-            type=sha,prefix=sha-
+            type=sha,prefix=g
             type=raw,value=latest,enable={{is_default_branch}}
           labels: |
             org.opencontainers.image.source=https://github.com/${{ github.repository }}
